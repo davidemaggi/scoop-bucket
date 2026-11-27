@@ -1,16 +1,16 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Use any MCP server from the shell: MCP tools as CLI commands for coding agents",
     "homepage": "https://github.com/davidemaggi/mcpsh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_amd64-signed.zip",
-            "hash": "2a0a2395f697bd84c5692394597e6afcdbcd7bb089a4e4ea4a826aee7159d6c3"
+            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.2/mcpsh_0.1.2_windows_amd64-signed.zip",
+            "hash": "16d87583a3ad1f6c0d55ad0a4e6c0af8fa578b880621a35f16a5702b95371423"
         },
         "arm64": {
-            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_arm64-signed.zip",
-            "hash": "74988e8bd1e4f42fdc2bde74996aa272a2ecfb337d099e74e7433b1e32f6e4ea"
+            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.2/mcpsh_0.1.2_windows_arm64-signed.zip",
+            "hash": "4bbd94d816ff1c20a0efa6f9ca45f3dfa3a9a645347320e6c2d1c039f97794cc"
         }
     },
     "bin": "mcpsh.exe",
