@@ -5,12 +5,12 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_amd64.zip",
-            "hash": "0f9644fb4c33b229bad768d33a0a2fd9abb3103045075685e88a203cb880bbeb"
+            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_amd64-signed.zip",
+            "hash": "2a0a2395f697bd84c5692394597e6afcdbcd7bb089a4e4ea4a826aee7159d6c3"
         },
         "arm64": {
-            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_arm64.zip",
-            "hash": "6d95ad7d37903fdd8bde1396ff32fbc7d325412214a067901ff171c97b9cdd6b"
+            "url": "https://github.com/davidemaggi/mcpsh/releases/download/v0.1.1/mcpsh_0.1.1_windows_arm64-signed.zip",
+            "hash": "74988e8bd1e4f42fdc2bde74996aa272a2ecfb337d099e74e7433b1e32f6e4ea"
         }
     },
     "bin": "mcpsh.exe",
@@ -20,14 +20,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/davidemaggi/mcpsh/releases/download/v$version/mcpsh_$version_windows_amd64.zip"
+                "url": "https://github.com/davidemaggi/mcpsh/releases/download/v$version/mcpsh_$version_windows_amd64-signed.zip"
             },
             "arm64": {
-                "url": "https://github.com/davidemaggi/mcpsh/releases/download/v$version/mcpsh_$version_windows_arm64.zip"
+                "url": "https://github.com/davidemaggi/mcpsh/releases/download/v$version/mcpsh_$version_windows_arm64-signed.zip"
             }
         },
         "hash": {
-            "url": "$baseurl/checksums.txt"
+            "url": "$baseurl/checksums-signed.txt"
         }
     }
 }
